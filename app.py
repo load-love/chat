@@ -1,14 +1,10 @@
 import streamlit as st
 from openai import OpenAI
 
-# 1. 客户端配置
 client = OpenAI(
-    api_key="sk-oioyzsywiyivrletznoberhbeuoictzmhwvzdeybtzjakwjx", 
+    api_key=st.secrets["API_KEY"], 
     base_url="https://api.siliconflow.cn/v1"
 )
-
-st.title("我的专属 AI 助手 🤖")
-
 # ================= 侧边栏部分 =================
 with st.sidebar:
     st.header("⚙️ 控制面板")
